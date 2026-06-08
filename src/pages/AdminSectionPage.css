@@ -1,0 +1,376 @@
+.admin-section-page {
+  min-height: 100vh;
+}
+
+.admin-section-hero {
+  padding: 48px 32px 36px;
+  background-color: #f1ece3;
+  text-align: center;
+}
+
+.admin-section-hero h1 {
+  font-size: 38px;
+  line-height: 1.2;
+  color: #1f1f1f;
+  margin-bottom: 16px;
+}
+
+.admin-section-hero p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.admin-section-content {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-card {
+  background-color: white;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.admin-card h2 {
+  font-size: 24px;
+  color: #1f1f1f;
+  margin-bottom: 18px;
+}
+
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.admin-form-full {
+  grid-column: 1 / -1;
+}
+
+.admin-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #1f1f1f;
+}
+
+.admin-form input,
+.admin-form textarea {
+  min-height: 42px;
+  padding: 10px 14px;
+  border: 1px solid #d6d6d6;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #222;
+  background-color: white;
+}
+
+.admin-form textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.admin-form input[type="file"] {
+  min-height: auto;
+  padding: 4px 0;
+  border: none;
+  background: transparent;
+}
+
+.admin-form-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-success {
+  margin-top: 16px;
+  color: #1f7a1f;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.admin-error {
+  margin-top: 16px;
+  color: #b22222;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.admin-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.admin-section-header .secondary-btn {
+  min-height: 40px;
+}
+
+.admin-search-input,
+.admin-filter-select {
+  min-height: 40px;
+  min-width: 240px;
+  padding: 0 12px;
+  border: 1px solid #d6d6d6;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #222;
+  background-color: white;
+}
+
+.admin-bookings-toolbar {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-show-list,
+.admin-bookings-list,
+.admin-users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.admin-show-item {
+  display: grid;
+  grid-template-columns: minmax(260px, 1.2fr) auto;
+  gap: 16px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background-color: #f8f6f2;
+  align-items: center;
+}
+
+.admin-user-item {
+  display: grid;
+  grid-template-columns: minmax(260px, 1.2fr) auto;
+  gap: 18px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background-color: #f8f6f2;
+  align-items: center;
+}
+
+.admin-booking-item {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.1fr) minmax(320px, 1.4fr) auto;
+  gap: 18px;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background-color: #f8f6f2;
+  align-items: center;
+}
+
+.admin-show-info h3 {
+  font-size: 19px;
+  color: #1f1f1f;
+  margin-bottom: 6px;
+}
+
+.admin-user-info h3 {
+  font-size: 20px;
+  color: #1f1f1f;
+  margin-bottom: 6px;
+}
+
+.admin-show-info p,
+.admin-user-info p {
+  color: #444;
+  line-height: 1.4;
+  font-size: 14px;
+  margin-bottom: 3px;
+}
+
+.admin-booking-info h3 {
+  font-size: 22px;
+  color: #1f1f1f;
+  margin-bottom: 8px;
+}
+
+.admin-booking-info > p {
+  color: #444;
+  line-height: 1.45;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.admin-booking-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.admin-booking-meta-box {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admin-booking-meta-box span {
+  font-size: 12px;
+  color: #666;
+}
+
+.admin-booking-meta-box strong {
+  font-size: 14px;
+  color: #1f1f1f;
+  line-height: 1.4;
+}
+
+.admin-show-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  align-self: center;
+}
+
+.admin-user-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+  align-self: center;
+}
+
+.admin-booking-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+  align-self: center;
+}
+
+.admin-show-actions .primary-btn,
+.admin-show-actions .secondary-btn {
+  min-height: 38px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+
+.booking-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-pending {
+  background-color: #f1ece3;
+  color: #8b5e1a;
+}
+
+.status-confirmed {
+  background-color: #e3f3e3;
+  color: #1f7a1f;
+}
+
+.status-cancelled {
+  background-color: #f6e3e3;
+  color: #b22222;
+}
+
+@media (max-width: 1100px) {
+  .admin-booking-item {
+    grid-template-columns: 1fr;
+    align-items: flex-start;
+  }
+
+  .admin-booking-actions {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-search-input,
+  .admin-filter-select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .admin-bookings-toolbar {
+    width: 100%;
+  }
+
+  .admin-form {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-show-item {
+    grid-template-columns: 1fr;
+    align-items: flex-start;
+  }
+
+  .admin-user-item {
+    grid-template-columns: 1fr;
+    align-items: flex-start;
+  }
+
+  .admin-show-actions,
+  .admin-user-actions {
+    justify-content: flex-start;
+  }
+
+  .admin-booking-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-section-hero {
+    padding: 40px 20px 28px;
+  }
+
+  .admin-section-content {
+    padding: 20px;
+  }
+
+  .admin-card {
+    padding: 18px;
+  }
+}
+
+.admin-pagination-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: #555;
+}
+
+.admin-pagination {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-pagination-page {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1f1f1f;
+}

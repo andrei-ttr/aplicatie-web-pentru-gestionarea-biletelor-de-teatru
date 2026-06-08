@@ -1,0 +1,161 @@
+.summary-page {
+  min-height: 100vh;
+}
+
+.summary-section {
+  padding: 80px 48px;
+}
+
+.summary-section h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  color: #1f1f1f;
+  margin-bottom: 32px;
+}
+
+.summary-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.summary-main-card,
+.summary-sidebar-card {
+  background-color: white;
+  border-radius: 14px;
+  padding: 32px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.summary-main-card h2,
+.summary-sidebar-card h2,
+.summary-seats-card h3 {
+  color: #1f1f1f;
+}
+
+.summary-main-card h2 {
+  margin-bottom: 16px;
+}
+
+.summary-description {
+  margin-bottom: 24px;
+  line-height: 1.7;
+  color: #444;
+}
+
+.summary-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.summary-detail-box {
+  padding: 24px;
+  border-radius: 12px;
+  background-color: #f8f6f2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.summary-label {
+  font-size: 14px;
+  color: #666;
+}
+
+.summary-seats-card {
+  padding: 24px;
+  border-radius: 12px;
+  background-color: #f1ece3;
+}
+
+.summary-seats-card h3 {
+  margin-bottom: 16px;
+}
+
+.summary-seats-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.seat-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background-color: #b22222;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.summary-sidebar-card {
+  position: sticky;
+  top: 24px;
+}
+
+.summary-price-row,
+.summary-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summary-price-row {
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #ece6db;
+}
+
+.summary-total-row {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #e3ddd2;
+  font-size: 20px;
+  color: #1f1f1f;
+}
+
+.summary-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.summary-empty {
+  min-height: 60vh;
+  padding: 80px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.summary-empty h1 {
+  font-size: 40px;
+  color: #1f1f1f;
+}
+
+.summary-empty p {
+  font-size: 18px;
+  color: #444;
+}
+
+.save-success {
+  margin-top: 16px;
+  color: #1f7a1f;
+  line-height: 1.6;
+}
+
+.save-error {
+  margin-top: 16px;
+  color: #b22222;
+  line-height: 1.6;
+}

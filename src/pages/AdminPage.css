@@ -1,0 +1,244 @@
+.admin-page {
+  min-height: 100vh;
+}
+
+.admin-hero {
+  padding: 64px 48px 48px;
+  background-color: #f1ece3;
+  text-align: center;
+}
+
+.admin-hero h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  color: #1f1f1f;
+  margin-bottom: 20px;
+}
+
+.admin-hero p {
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #444;
+}
+
+.admin-content {
+  padding: 32px 48px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-dashboard-state {
+  background-color: white;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.admin-dashboard-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.admin-dashboard-panel {
+  background-color: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.admin-recent-panel {
+  margin-top: 0;
+}
+
+.admin-panel-header {
+  margin-bottom: 20px;
+}
+
+.admin-panel-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-panel-header h2 {
+  font-size: 24px;
+  color: #1f1f1f;
+  margin-bottom: 8px;
+}
+
+.admin-panel-header p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.admin-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.admin-metric-card {
+  background-color: #f8f6f2;
+  border-radius: 12px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.admin-metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.admin-metric-label {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #666;
+}
+
+.admin-metric-value {
+  font-size: 34px;
+  line-height: 1.1;
+  color: #1f1f1f;
+}
+
+.admin-recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-recent-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background-color: #f8f6f2;
+  flex-wrap: wrap;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.admin-recent-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.admin-recent-main h3 {
+  font-size: 18px;
+  color: #1f1f1f;
+  margin-bottom: 6px;
+}
+
+.admin-recent-main p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.admin-recent-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.admin-recent-meta span {
+  font-size: 14px;
+  color: #444;
+}
+
+.booking-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-pending {
+  background-color: #f1ece3;
+  color: #8b5e1a;
+}
+
+.status-confirmed {
+  background-color: #e3f3e3;
+  color: #1f7a1f;
+}
+
+.status-cancelled {
+  background-color: #f6e3e3;
+  color: #b22222;
+}
+
+.admin-error {
+  color: #b22222;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+  .admin-dashboard-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-hero {
+    padding: 52px 20px 36px;
+  }
+
+  .admin-hero h1 {
+    font-size: 38px;
+    margin-bottom: 16px;
+  }
+
+  .admin-hero p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .admin-content {
+    padding: 20px 20px 40px;
+  }
+
+  .admin-dashboard-panel {
+    padding: 18px;
+  }
+
+  .admin-metric-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-metric-card {
+    padding: 16px 14px;
+  }
+
+  .admin-metric-value {
+    font-size: 28px;
+  }
+
+  .admin-recent-item {
+    padding: 14px 14px;
+  }
+}
